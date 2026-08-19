@@ -470,20 +470,29 @@ static void ChangePositionUpdateSpriteAnims(u16 oldPosition, u8 taskId) // turn 
     PrintTextToBottomBar(CHOOSE_MON);
 }
 
-static void BirchCase_GiveMon() // Function that calls the GiveMon function pulled from Expansion by Lunos and Ghoulslash
+static void BirchCase_GiveMon()
 {
-    u8 *evs = (u8 *) sStarterChoices[sBirchCaseDataPtr->handPosition].evs;
-    u8 *ivs = (u8 *) sStarterChoices[sBirchCaseDataPtr->handPosition].ivs;
-    u16 *moves = (u16 *) sStarterChoices[sBirchCaseDataPtr->handPosition].moves;
-    //FlagSet(FLAG_SYS_POKEMON_GET);
-    //gSpecialVar_Result = BirchCase_GiveMonParameterized(sStarterChoices[sBirchCaseDataPtr->handPosition].species, sStarterChoices[sBirchCaseDataPtr->handPosition].level, \
-                sStarterChoices[sBirchCaseDataPtr->handPosition].item, sStarterChoices[sBirchCaseDataPtr->handPosition].ball, \
-                sStarterChoices[sBirchCaseDataPtr->handPosition].nature, sStarterChoices[sBirchCaseDataPtr->handPosition].abilityNum, \
-                sStarterChoices[sBirchCaseDataPtr->handPosition].gender, evs, ivs, moves, \
-                sStarterChoices[sBirchCaseDataPtr->handPosition].ggMaxFactor, sStarterChoices[sBirchCaseDataPtr->handPosition].teraType,\
-                sStarterChoices[sBirchCaseDataPtr->handPosition].isShinyExpansion);
-    // Bypassed customisation to use native method to give the starter.
-    gSpecialVar_Result = sStarterChoices[sBirchCaseDataPtr->handPosition].species;
+    u8 *evs = (u8 *)sStarterChoices[sBirchCaseDataPtr->handPosition].evs;
+    u8 *ivs = (u8 *)sStarterChoices[sBirchCaseDataPtr->handPosition].ivs;
+    u16 *moves = (u16 *)sStarterChoices[sBirchCaseDataPtr->handPosition].moves;
+
+    FlagSet(FLAG_SYS_POKEMON_GET);
+
+    gSpecialVar_Result = BirchCase_GiveMonParameterized(
+        sStarterChoices[sBirchCaseDataPtr->handPosition].species,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].level,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].item,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].ball,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].nature,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].abilityNum,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].gender,
+        evs,
+        ivs,
+        moves,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].ggMaxFactor,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].teraType,
+        sStarterChoices[sBirchCaseDataPtr->handPosition].isShinyExpansion
+    );
 }
 
 //==========FUNCTIONS==========//
