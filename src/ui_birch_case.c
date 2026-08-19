@@ -138,8 +138,10 @@ static const struct MonChoiceData sStarterChoices[9] =
     [BALL_TOP_FIRST]        = {SPECIES_MUDKIP},
     [BALL_TOP_SECOND]       = {
     .species = SPECIES_SLAKOTH,
+    .level = 5,
     .nature = NATURE_JOLLY,
     .gender = MON_MALE,
+    .evs = {6, 252, 0, 0, 0, 252},
     .ivs = {31, 31, 31, 31, 31, 31},
     .isShinyExpansion = TRUE,
 },
