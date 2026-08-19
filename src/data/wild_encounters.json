@@ -126,7 +126,11 @@
                 "min_level": 2,
                 "max_level": 2,
                 "species": "SPECIES_ZIGZAGOON"
-              },
+              },{
+  "min_level": 2,
+  "max_level": 3,
+  "species": "SPECIES_TREECKO"
+},
               {
                 "min_level": 2,
                 "max_level": 2,
