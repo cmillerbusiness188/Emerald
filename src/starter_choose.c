@@ -113,14 +113,14 @@ static const u8 sStarterLabelCoords[STARTER_MON_COUNT][2] =
 
 static const u16 sStarterMon[STARTER_MON_COUNT] =
 {
-    SPECIES_TREECKO,
+    SPECIES_SLAKOTH,
     SPECIES_TORCHIC,
     SPECIES_MUDKIP,
 };
 
 static const u16 sStarterMon_NatDex[STARTER_MON_COUNT_NATDEX] =
 {
-    SPECIES_TREECKO,
+    SPECIES_SLAKOTH,
     SPECIES_TORCHIC,
     SPECIES_MUDKIP,
     SPECIES_BULBASAUR,
