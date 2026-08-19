@@ -136,7 +136,13 @@ struct MonChoiceData{ // This is the format used to define a mon, everything lef
 static const struct MonChoiceData sStarterChoices[9] = 
 {
     [BALL_TOP_FIRST]        = {SPECIES_MUDKIP},
-    [BALL_TOP_SECOND]       = {SPECIES_TREECKO},
+    [BALL_TOP_SECOND]       = {
+    .species = SPECIES_SLAKOTH,
+    .nature = NATURE_JOLLY,
+    .gender = MON_MALE,
+    .ivs = {31, 31, 31, 31, 31, 31},
+    .isShinyExpansion = TRUE,
+},
     [BALL_MIDDLE_FIRST]     = {SPECIES_TORCHIC},
 
     [BALL_TOP_THIRD]        = {SPECIES_CHIKORITA},
